@@ -1,0 +1,29 @@
+.row {
+    height: 100vh;
+}
+
+div[class^="col"] {
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+video {
+    aspect-ratio: 1.777;
+}
+
+
+
+svg {
+ width: 95%;
+ height: 95%;
+}
+
+.border{
+    background-color: rgb(155, 154, 154);
+}
+
+.background{
+    background-color: black;
+}
+
+
